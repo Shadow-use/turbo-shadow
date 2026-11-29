@@ -2710,5 +2710,18 @@
     "series": "Shadow Concepts",
     "id": 209,
     "date": "2026-11-28"
+  },
+  {
+    "model": "Vovkulaka Titan",
+    "specs": {
+      "hp": "1800",
+      "engine": "Quad-Motor Electric Drivetrain",
+      "0_100": "3.5s",
+      "top_speed": "280 km/h"
+    },
+    "image_prompt": "Cinematic automotive photography of the Vovkulaka Titan, a brutal cyber-offroader, parked inside a vast, naturally formed subterranean cavern. The car features sharp, aggressive lines, massive forged carbon body panels with a matte finish, and an imposing stance on huge, futuristic all-terrain tires. Subtle blue and yellow LED accents, representing Ukrainian motifs, glow from vents and underbody, casting a spectral light on the ancient surroundings. The cavern walls are composed of eroded limestone, interspersed with shimmering crystalline formations and bioluminescent moss, creating an ethereal, otherworldly glow. Sleek, minimalist futuristic Ukrainian tech installations are seamlessly integrated into the rock, with subtle holographic interfaces. A wide, tranquil bioluminescent underground river flows in the background, reflecting the car's aggressive silhouette and the cave's mystical light. The lighting is dramatic, soft, and diffused, filtering from hidden sources to highlight the forged carbon textures and the glowing Ukrainian motifs. The atmosphere is mysterious, powerful, and deeply rooted in the ancient earth, yet undeniably ultra-modern. No people are present.",
+    "series": "UA Custom Concepts",
+    "id": 210,
+    "date": "2026-11-29"
   }
 ]
