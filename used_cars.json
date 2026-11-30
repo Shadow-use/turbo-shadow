@@ -2723,5 +2723,18 @@
     "series": "UA Custom Concepts",
     "id": 210,
     "date": "2026-11-29"
+  },
+  {
+    "model": "Venturi 400 GT",
+    "specs": {
+      "hp": 408,
+      "engine": "3.0L Twin-Turbo V6",
+      "0_100": "4.7s",
+      "top_speed": "290 km/h"
+    },
+    "image_prompt": "A lone Venturi 400 GT, bathed in the dramatic, low-key light of an approaching thunderstorm, sits defiantly on damp asphalt. The car is parked near the monumental arches of an ancient Roman aqueduct in the Italian countryside, which stretches endlessly into the distance. Heavy, dark storm clouds dominate the sky, with distant, subtle flashes of lightning briefly illuminating their menacing forms. The last rays of a fading sunset pierce through gaps in the clouds, casting long, sharp shadows and creating a striking contrast with the darkening landscape. The ground is slick with recent rain, reflecting the dramatic sky and the car's sleek lines. The air is thick with the raw anticipation of the storm. Shot with a 35mm film photography aesthetic, a low-angle perspective emphasizing the car's stance against the vast, timeless structure and the turbulent sky, capturing a sense of solitary power and impending drama. The scene is imbued with a cool, moody color palette, broken by the warm glint on the car's body from the last sunlight.",
+    "series": "Легенди 90-х",
+    "id": 211,
+    "date": "2026-11-30"
   }
 ]
