@@ -2736,5 +2736,18 @@
     "series": "Легенди 90-х",
     "id": 211,
     "date": "2026-11-30"
+  },
+  {
+    "model": "Honda Civic EG Hatchback (K20 Turbo Modified)",
+    "specs": {
+      "hp": "450",
+      "engine": "2.0L K20 Turbo Swap",
+      "0_100": "3.8s",
+      "top_speed": "280 km/h"
+    },
+    "image_prompt": "cinematic night street racing, a heavily modified Honda Civic EG Hatchback, widebody kit, aggressive stance, and subtle underglow, violently speeding through a forgotten, overgrown urban canal system. The dark, murky water of the canal reflects blurred, distant city lights and the car's intense, cutting headlights. Graffiti-covered concrete banks, intertwined with wild vines, rise sharply, forming a narrow, echoing tunnel. Thick, atmospheric steam or exhaust fumes rise from the asphalt, dramatically illuminated by the car's vibrant taillights and a single, flickering, broken industrial lamp overhead. Dynamic motion blur on the background and surroundings, with the car in sharp, aggressive focus, conveying extreme velocity and raw, untamed power. Gritty, secretive, underground atmosphere.",
+    "series": "Midnight Crew",
+    "id": 212,
+    "date": "2026-12-01"
   }
 ]
