@@ -2762,5 +2762,18 @@
     "series": "Hyper Speed",
     "id": 213,
     "date": "2026-12-03"
+  },
+  {
+    "model": "Audi RS Q8 Custom Expedition",
+    "specs": {
+      "hp": "600",
+      "engine": "4.0L Twin-Turbo V8",
+      "0_100": "3.8s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "Action off-road photography of a high-performance modern luxury SUV battling through an aggressive flash flood on a tropical volcanic riverbed. Massive brown water splashes, flying mud, and heavy torrential rain slashing through the frame. Dynamic low-angle shot, dramatic moody lighting piercing through dark stormy clouds, motion blur in the background, ultra-detailed textures of wet metal and surging water.",
+    "series": "Off-Road Beasts",
+    "id": 214,
+    "date": "2026-12-04"
   }
 ]
