@@ -2788,5 +2788,18 @@
     "series": "Shadow Concepts",
     "id": 215,
     "date": "2026-12-05"
+  },
+  {
+    "model": "CHUMAK APEX",
+    "specs": {
+      "hp": "1450",
+      "engine": "Twin-Turbo V8 + Quad-Motors",
+      "0_100": "1.9s",
+      "top_speed": "410 km/h"
+    },
+    "image_prompt": "Cinematic automotive photography of a brutal custom hypercar embodying Ukrainian spirit, featuring aggressive aerodynamic bodywork made of forged carbon fiber. Subtle trident-shaped motifs glowing with soft amber and blue light integrated into the LED matrix headlights and rear light bar. The car is parked on a high-tech panoramic flyover bridge running alongside the wide, majestic Dnipro River during golden hour. Warm morning sunlight reflects off the metallic paint and glass surfaces, volumetric morning mist rising from the water, dramatic long shadows, photorealistic, 8k resolution.",
+    "series": "UA Custom Concepts",
+    "id": 216,
+    "date": "2026-12-06"
   }
 ]
