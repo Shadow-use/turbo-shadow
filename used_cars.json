@@ -2801,5 +2801,18 @@
     "series": "UA Custom Concepts",
     "id": 216,
     "date": "2026-12-06"
+  },
+  {
+    "model": "Toyota Chaser Tourer V (JZX100)",
+    "specs": {
+      "hp": "280",
+      "engine": "2.5L Turbo I6",
+      "0_100": "6.1s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "35mm film photography aesthetic, a white Toyota Chaser Tourer V parked on an abandoned concrete pier during a dense coastal fog at sunrise, soft warm orange light piercing through thick mist, wet asphalt reflecting faint pastel tones of the dawn, cinematic composition, vintage film grain, moody atmosphere.",
+    "series": "Легенди 90-х",
+    "id": 217,
+    "date": "2026-12-07"
   }
 ]
