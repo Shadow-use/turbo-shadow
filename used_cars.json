@@ -2814,5 +2814,18 @@
     "series": "Легенди 90-х",
     "id": 217,
     "date": "2026-12-07"
+  },
+  {
+    "model": "BMW M5 (E34) Touring",
+    "specs": {
+      "hp": "380",
+      "engine": "3.8L S38B38 I6",
+      "0_100": "5.9s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "Cinematic night street racing, a heavily tuned BMW M5 E34 Touring drifting through a multi-level underground parking garage with flickering fluorescent lights casting harsh shadows and high-contrast highlights on the wet concrete floor, glowing red taillight trails, aggressive motion blur, dramatic reflections on the dark metallic body paint, moody atmosphere.",
+    "series": "Midnight Crew",
+    "id": 218,
+    "date": "2026-12-08"
   }
 ]
