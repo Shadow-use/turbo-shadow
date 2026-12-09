@@ -2827,5 +2827,18 @@
     "series": "Midnight Crew",
     "id": 218,
     "date": "2026-12-08"
+  },
+  {
+    "model": "1974 Lancia Stratos HF",
+    "specs": {
+      "hp": "190",
+      "engine": "2.4L Dino V6",
+      "0_100": "6.8s",
+      "top_speed": "232 km/h"
+    },
+    "image_prompt": "Cinematic moody realism style, a vintage 1974 Lancia Stratos HF resting inside an abandoned old hangar with dramatic light rays piercing through the broken roof. Focus on intricate details: weathered wedge-shaped fiberglass bodywork, oxidized paint texture, accumulating dust on the windshield, chrome bumpers showing light pitting, and period-correct rally wheels with grime in the spokes. Atmospheric volumetric dust particles floating in the shafts of sunlight, high contrast, gritty texture.",
+    "series": "Garage Finds",
+    "id": 219,
+    "date": "2026-12-09"
   }
 ]
