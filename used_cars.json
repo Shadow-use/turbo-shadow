@@ -2840,5 +2840,18 @@
     "series": "Garage Finds",
     "id": 219,
     "date": "2026-12-09"
+  },
+  {
+    "model": "Zenvo TSR-GT",
+    "specs": {
+      "hp": "1376",
+      "engine": "5.8L Twin-Supercharged V8",
+      "0_100": "2.9s",
+      "top_speed": "424 km/h"
+    },
+    "image_prompt": "High-speed tracking shot of a sleek hypercar racing through an underground glowing neon-lit subterranean tunnel with futuristic crystal formations, intense motion blur on the asphalt and spinning wheels, dramatic cinematic lighting, reflections on the wet floor, 8k resolution, photorealistic.",
+    "series": "Hyper Speed",
+    "id": 220,
+    "date": "2026-12-10"
   }
 ]
