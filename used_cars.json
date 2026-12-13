@@ -2879,5 +2879,18 @@
     "series": "Shadow Concepts",
     "id": 222,
     "date": "2026-12-12"
+  },
+  {
+    "model": "CHOMAG HULK-V",
+    "specs": {
+      "hp": "1350",
+      "engine": "8.0L Quad-Turbo V12",
+      "0_100": "2.1s",
+      "top_speed": "410 km/h"
+    },
+    "image_prompt": "Cinematic automotive photography of an aggressive custom cyberpunk hypercar featuring forged carbon body panels, sharp aerodynamic angles, and faint amber trident motifs integrated into the minimalist LED headlights and rear light bar. The vehicle is parked at a cozy yet ultra-modern secret underground base in the wide Ukrainian steppe, lit by soft ambient neon strips and moonlight filtering through a heavy retractable roof. Ultra-detailed textures, moody and atmospheric lighting, 8k resolution, photorealistic.",
+    "series": "UA Custom Concepts",
+    "id": 223,
+    "date": "2026-12-13"
   }
 ]
