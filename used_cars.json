@@ -2892,5 +2892,18 @@
     "series": "UA Custom Concepts",
     "id": 223,
     "date": "2026-12-13"
+  },
+  {
+    "model": "BMW 850i (E31)",
+    "specs": {
+      "hp": "300",
+      "engine": "5.0L V12",
+      "0_100": "6.8s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "35mm film photography aesthetic, a sleek BMW 850i E31 parked on a lonely coastal cliff overlooking a stormy dark ocean at dusk, dramatic moody lighting with cool blue tones and a warm amber glow from the headlights, heavy mist and sea spray in the air, cinematic wide-angle shot capturing the timeless 90s grand tourer silhouette against the roaring waves",
+    "series": "Легенди 90-х",
+    "id": 224,
+    "date": "2026-12-14"
   }
 ]
