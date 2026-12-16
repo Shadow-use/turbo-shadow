@@ -2905,5 +2905,18 @@
     "series": "Легенди 90-х",
     "id": 224,
     "date": "2026-12-14"
+  },
+  {
+    "model": "1973 Porsche 911 Carrera RS 2.7",
+    "specs": {
+      "hp": "210",
+      "engine": "2.7L Flat-6",
+      "0_100": "5.8s",
+      "top_speed": "245 km/h"
+    },
+    "image_prompt": "Cinematic moody realism, a vintage 1973 Porsche 911 Carrera RS parked inside a dusty abandoned warehouse, dramatic sunbeams piercing through broken glass in the roof, illuminating floating dust motes in the air. Extreme close-up focus on the weathered paint texture, glossy chrome accents, peeling rust on the wheel arches, and vintage ducktail spoiler. Dark, moody atmosphere, highly detailed reflections, photorealistic, 8k resolution.",
+    "series": "Garage Finds",
+    "id": 225,
+    "date": "2026-12-16"
   }
 ]
