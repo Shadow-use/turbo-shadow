@@ -2918,5 +2918,18 @@
     "series": "Garage Finds",
     "id": 225,
     "date": "2026-12-16"
+  },
+  {
+    "model": "1974 Porsche 911 Carrera RS 3.0",
+    "specs": {
+      "hp": "230",
+      "engine": "3.0L Flat-6",
+      "0_100": "5.5s",
+      "top_speed": "245 km/h"
+    },
+    "image_prompt": "Cinematic moody realism style. A vintage 1974 Porsche 911 Carrera RS parked deep inside a dusty old aircraft hangar. Dramatic sunbeams pierce through the broken corrugated metal roof, cutting through thick floating dust motes. Extreme close-up focus on the weathered Guards Red paint with fine micro-scratches, polished chrome window trims, and heavy patinated rust along the lower rocker panels. Dim, atmospheric lighting casting deep shadows, highlighting the aggressive ducktail spoiler and wide Fuchs wheels.",
+    "series": "Garage Finds",
+    "id": 226,
+    "date": "2026-12-16"
   }
 ]
