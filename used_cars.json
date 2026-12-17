@@ -2931,5 +2931,18 @@
     "series": "Garage Finds",
     "id": 226,
     "date": "2026-12-16"
+  },
+  {
+    "model": "Pininfarina Battista",
+    "specs": {
+      "hp": "1900",
+      "engine": "Quad-Electric Motors",
+      "0_100": "1.86s",
+      "top_speed": "350 km/h"
+    },
+    "image_prompt": "High-speed tracking shot of an exclusive hypercar driving through a bioluminescent neon-lit kelp forest underwater tunnel with glass walls, intense motion blur on the background and rotating wheels, vibrant cyan and purple illumination, cinematic atmosphere, no text.",
+    "series": "Hyper Speed",
+    "id": 227,
+    "date": "2026-12-17"
   }
 ]
