@@ -2944,5 +2944,18 @@
     "series": "Hyper Speed",
     "id": 227,
     "date": "2026-12-17"
+  },
+  {
+    "model": "Audi RS Q e-tron E2 Rally Raid Spec",
+    "specs": {
+      "hp": "680",
+      "engine": "Electric Dual-Motor & TFSI",
+      "0_100": "4.5s",
+      "top_speed": "170 km/h"
+    },
+    "image_prompt": "Action off-road photography of an advanced rally raid vehicle driving through a surreal bioluminescent crystal cavern filled with glowing turquoise underground rivers, heavy water splashes, dramatic low-angle lighting, hyper-realistic, 8k resolution, mud and water particles frozen mid-air.",
+    "series": "Off-Road Beasts",
+    "id": 228,
+    "date": "2026-12-18"
   }
 ]
