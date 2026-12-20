@@ -2970,5 +2970,18 @@
     "series": "Shadow Concepts",
     "id": 229,
     "date": "2026-12-19"
+  },
+  {
+    "model": "UA Custom Chornohora Apex",
+    "specs": {
+      "hp": "1450",
+      "engine": "4.0L Twin-Turbo V8 Hybrid",
+      "0_100": "2.3s",
+      "top_speed": "410 km/h"
+    },
+    "image_prompt": "Cinematic automotive photography of a brutal custom supercar built with forged carbon fiber body panels, featuring subtle amber LED light accents embedded in the aggressive aerodynamic lines, driving at high speed through a high-tech rally stage deep in the Carpathian mountains, misty pine forests, dramatic natural lighting, motion blur on the background, 8k resolution, photorealistic.",
+    "series": "UA Custom Concepts",
+    "id": 230,
+    "date": "2026-12-20"
   }
 ]
