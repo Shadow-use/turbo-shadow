@@ -2983,5 +2983,18 @@
     "series": "UA Custom Concepts",
     "id": 230,
     "date": "2026-12-20"
+  },
+  {
+    "model": "Toyota Soarer (Z30)",
+    "specs": {
+      "hp": "280",
+      "engine": "2.5L Twin-Turbo 1JZ-GTE",
+      "0_100": "6.2s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "35mm film photography aesthetic, an abandoned concrete multi-story parking garage rooftop at twilight, wet asphalt reflecting a dramatic sunset with purple and orange hues, soft mist rolling in through the open pillars, low angle shot focusing on the rear stance of the sports coupe, authentic vintage grain and natural lighting",
+    "series": "Легенди 90-х",
+    "id": 231,
+    "date": "2026-12-21"
   }
 ]
