@@ -3009,5 +3009,18 @@
     "series": "Midnight Crew",
     "id": 232,
     "date": "2026-12-22"
+  },
+  {
+    "model": "1970 Alfa Romeo Montreal",
+    "specs": {
+      "hp": "200",
+      "engine": "2.6L V8",
+      "0_100": "7.1s",
+      "top_speed": "220 km/h"
+    },
+    "image_prompt": "Cinematic moody realism style. A vintage 1970 Alfa Romeo Montreal sitting quietly inside an abandoned 1960s gas station with peeling vintage signage. Dusty air particles float through dramatic shafts of sunlight piercing through broken roof panels. Extreme macro focus on the weathered metallic paint texture, heavy chrome bumper pitting, and dust accumulated on the louvered headlight covers. Wet oil stains on the cracked concrete floor reflecting faint amber light. No people, hyper-detailed automotive decay atmosphere.",
+    "series": "Garage Finds",
+    "id": 233,
+    "date": "2026-12-23"
   }
 ]
