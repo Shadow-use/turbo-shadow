@@ -3022,5 +3022,18 @@
     "series": "Garage Finds",
     "id": 233,
     "date": "2026-12-23"
+  },
+  {
+    "model": "Pagani Huayra R",
+    "specs": {
+      "hp": "850",
+      "engine": "6.0L V12 Naturally Aspirated",
+      "0_100": "2.7s",
+      "top_speed": "383 km/h"
+    },
+    "image_prompt": "A high-speed tracking shot of a sleek Pagani Huayra R hypercar racing across an endless, mirror-like salt flat reflecting a vibrant twilight sky with purple and orange hues. Extreme motion blur on the asphalt-like salt surface and spinning wheels, dynamic low-angle photography capturing the aerodynamic curves of the car, sharp focus on the chassis while the horizon streaks past with intense speed.",
+    "series": "Hyper Speed",
+    "id": 234,
+    "date": "2026-12-24"
   }
 ]
