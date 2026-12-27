@@ -3061,5 +3061,18 @@
     "series": "Shadow Concepts",
     "id": 236,
     "date": "2026-12-26"
+  },
+  {
+    "model": "UA Custom Zorya Hyper-GT",
+    "specs": {
+      "hp": "1350",
+      "engine": "4.0L Twin-Turbo V8 Hybrid",
+      "0_100": "2.1s",
+      "top_speed": "410 km/h"
+    },
+    "image_prompt": "Cinematic automotive photography of an aggressive custom supercar featuring forged carbon body panels and subtle trident motifs integrated into the glowing amber LED light strips. The vehicle is parked on a high-tech racing stage deep within the majestic Carpathian mountains at dusk, with misty pine forests and sharp peaks in the background. Dramatic volumetric lighting highlighting the aerodynamic curves and wide stance, wet asphalt reflecting the ambient glow, 8k resolution, photorealistic.",
+    "series": "UA Custom Concepts",
+    "id": 237,
+    "date": "2026-12-27"
   }
 ]
