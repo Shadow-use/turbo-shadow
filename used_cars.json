@@ -3074,5 +3074,18 @@
     "series": "UA Custom Concepts",
     "id": 237,
     "date": "2026-12-27"
+  },
+  {
+    "model": "Toyota Supra (A80)",
+    "specs": {
+      "hp": "320",
+      "engine": "3.0L Twin-Turbo I6",
+      "0_100": "4.6s",
+      "top_speed": "250 km/h"
+    },
+    "image_prompt": "35mm film photography aesthetic, a sleek sports car parked on a foggy morning mountain pass during sunrise, soft golden hour sunlight piercing through dense pine trees, wet asphalt reflecting a gentle orange glow, cinematic depth of field, natural film grain, low angle front three-quarter view.",
+    "series": "Легенди 90-х",
+    "id": 238,
+    "date": "2026-12-28"
   }
 ]
