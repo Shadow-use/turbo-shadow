@@ -3087,5 +3087,18 @@
     "series": "Легенди 90-х",
     "id": 238,
     "date": "2026-12-28"
+  },
+  {
+    "model": "Toyota Chaser Tourer V (JZX100)",
+    "specs": {
+      "hp": "520",
+      "engine": "2.5L 1JZ-GTE Twin-Turbo I6",
+      "0_100": "4.1s",
+      "top_speed": "290 km/h"
+    },
+    "image_prompt": "Cinematic night street racing, a heavily tuned aggressive Toyota Chaser Tourer V drifting through a dimly lit multi-level underground parking structure with flickering fluorescent lights casting stark industrial shadows. Heavy motion blur on the asphalt, concrete pillars blurring by, reflections of amber and cyan tail lights gleaming on the wet concrete floor, dramatic low-angle shot capturing the raw speed and power.",
+    "series": "Midnight Crew",
+    "id": 239,
+    "date": "2026-12-29"
   }
 ]
