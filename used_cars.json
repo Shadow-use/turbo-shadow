@@ -3100,5 +3100,18 @@
     "series": "Midnight Crew",
     "id": 239,
     "date": "2026-12-29"
+  },
+  {
+    "model": "1970 Datsun 240Z",
+    "specs": {
+      "hp": "151",
+      "engine": "2.4L L24 Inline-6",
+      "0_100": "8.0s",
+      "top_speed": "201 km/h"
+    },
+    "image_prompt": "Cinematic moody realism, a vintage 1970 Datsun 240Z resting inside a dusty old aircraft hangar, dramatic sunbeams piercing through the broken corrugated metal roof, highlighting floating dust motes in the air. Close-up focus on the weathered metallic orange paint, heavy patina, surface rust around the wheel arches, and intricate chrome trim reflecting faint light. The atmosphere is quiet, melancholic, and abandoned. Masterpiece, highly detailed textures.",
+    "series": "Garage Finds",
+    "id": 240,
+    "date": "2026-12-30"
   }
 ]
