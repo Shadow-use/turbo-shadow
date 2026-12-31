@@ -3113,5 +3113,18 @@
     "series": "Garage Finds",
     "id": 240,
     "date": "2026-12-30"
+  },
+  {
+    "model": "Pagani Utopia",
+    "specs": {
+      "hp": "852",
+      "engine": "6.0L Twin-Turbo V12",
+      "0_100": "2.8s",
+      "top_speed": "370 km/h"
+    },
+    "image_prompt": "High-speed tracking shot of a silver Pagani Utopia racing on a futuristic elevated highway during a winter night, vibrant festive New Year style, bright colorful fireworks exploding in the night sky above a glowing cyberpunk megacity, intense motion blur on the asphalt and the spinning wheels, cinematic lighting reflecting off the sleek carbon fiber body, snow particles swirling in the air, holiday mood.",
+    "series": "Hyper Speed",
+    "id": 241,
+    "date": "2026-12-31"
   }
 ]
