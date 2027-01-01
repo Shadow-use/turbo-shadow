@@ -3126,5 +3126,18 @@
     "series": "Hyper Speed",
     "id": 241,
     "date": "2026-12-31"
+  },
+  {
+    "model": "Audi RS Q e-tron E2 Rally Raid Spec",
+    "specs": {
+      "hp": "680",
+      "engine": "Electric Dual-Motor + DTM Turbo",
+      "0_100": "4.5s",
+      "top_speed": "180 km/h"
+    },
+    "image_prompt": "Action off-road photography of an Audi RS Q e-tron E2 racing through a dense, muddy forest with deep mud ruts after a heavy torrential downpour. Aggressive overcast weather, dramatic mist weaving through tall pine trees. Dynamic mud and water splashes erupting from heavy-duty off-road tires as the vehicle plows aggressively through a massive mud puddle. High-speed shutter capturing flying dirt particles, dramatic natural lighting filtering through dense canopy.",
+    "series": "Off-Road Beasts",
+    "id": 242,
+    "date": "2027-01-01"
   }
 ]
